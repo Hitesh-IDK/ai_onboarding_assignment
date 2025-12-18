@@ -1,0 +1,14 @@
+[project]
+name = "visual-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.75.0",
+    "numpy>=2.3.5",
+    "opencv-python>=4.11.0.86",
+    "pillow>=12.0.0",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.1",
+]
